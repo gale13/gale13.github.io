@@ -153,7 +153,7 @@ I am currently a Postdoctoral Fellow at The Chinese University of Hong Kong, She
   Xiaochuan Ma, **Xinyu Lu**\*. ESG-SCAPE: Measuring Category Misalignment between Internal ESG Concerns and Prior Plan Commitments. 21st INFORMS Workshop on Data Mining and Decision Analytics (DMDA), 2026. (\*Corresponding author)
 
 - <span style="background-color:#e11d48;color:white;padding:2px 6px;border-radius:4px;font-size:0.8em;">CCF-A</span>
-  Yikai Lu, Yifei Wu, **Xinyu Lu**, Tongxin Li. A World in Pieces: Structural Certification of General Agents[C]. International Conference on Machine Learning (ICML), 2026. Accepted.
+  Yikai Lu, Yifei Wu, **Xinyu Lu**, Tongxin Li. A World in Pieces: Structural Certification of General Agents[C]. International Conference on Machine Learning (ICML), 2026.
 
 - <span style="background-color:#e11d48;color:white;padding:2px 6px;border-radius:4px;font-size:0.8em;">CCF-A</span>
   Yuxin Liu, Yuezhang Peng, Hefeng Zhou, Hongze Liu, **Xinyu Lu**, Jiong Lou, Chentao Wu, Wei Zhao, Jie Li. LOVO: Efficient Complex Object Query in Large-Scale Video Datasets[C]//2025 IEEE 41th International Conference on Data Engineering (ICDE). 2025.
